@@ -81,7 +81,6 @@ The specialized SPSC and Bounded queues are in a class of their own, allocating 
 
 ---
 
-**Works Cited**
-
-ItsMeForLua. *cl-freelock/dataset*. GitHub, https://github.com/ItsMeForLua/cl-freelock/tree/dataset. Accessed 5 Aug. 2025.
-
+All benchmark data is available in our dedicated dataset branch:
+- **CSV File**: [benchmark_results.csv](https://github.com/ItsMeForLua/cl-freelock/blob/dataset/benchmark_results.csv)
+- **Raw Data Branch**: [dataset](https://github.com/ItsMeForLua/cl-freelock/tree/dataset)
