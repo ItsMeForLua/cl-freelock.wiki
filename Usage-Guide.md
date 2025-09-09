@@ -1,4 +1,5 @@
 ### NOTE: This wiki is getting updated soon to provide details regarding all 23 functions/macros
+> See [here](https://github.com/ItsMeForLua/cl-freelock/discussions/2#discussion-8868363) for details.
 
 ---
 
