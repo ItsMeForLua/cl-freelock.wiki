@@ -1,3 +1,7 @@
+### NOTE: This wiki is getting updated soon to provide details regarding all 23 functions/macros
+
+---
+
 ### **Getting Started**
 
 First, load the library into your project:
